@@ -1,0 +1,31 @@
+{
+  "name": "juristech-sentinel-mcp",
+  "version": "4.0.0",
+  "description": "Lightweight zero-dependency SDK, offline Ed25519 JWKS mandate verifier, and MCP bridge for JurisTech Sentinel.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/drzyogoca-max/juristech-sentinel-mcp.git"
+  },
+  "homepage": "https://www.juristech.solutions/sentinel",
+  "keywords": [
+    "mcp",
+    "ai-agents",
+    "guardrails",
+    "ed25519",
+    "legal-ai",
+    "juristech-sentinel"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
